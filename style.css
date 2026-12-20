@@ -1,0 +1,181 @@
+.logo{
+width: 10vh;
+}
+
+.sitelabel{
+color: yellow;
+}
+
+body{
+background-color: blueviolet ;
+margin: 0px;
+}
+
+nav{
+width:fit-content;
+height: 10vh;
+line-height: 25px;
+}
+
+.container{
+width: 100%;
+height: 10vh;
+background-color: rgba(0, 0, 0, 0.096);
+display: flex;
+position: relative;
+}
+
+nav li{
+display: inline-block;
+    margin: 10px 0px;
+text-decoration: none;
+list-style-type: none;
+font-size: 15px;
+color: yellow;
+}
+
+nav ol{
+margin: 0px;
+padding: 0px;
+}
+
+li a{
+display: inline-block;
+text-decoration: solid;
+background-color: rgba(0, 0, 0, 0.419);
+color: rgb(43, 0, 255);
+height: 4vh;
+}
+
+nav li{
+margin: 0px;
+}
+
+li a:hover{
+background-color: limegreen;
+
+}
+
+#singin{
+display: inline-block;
+height: 10vh;
+width: 120px;
+background-color: rgb(51, 0, 64);
+border-radius: 15px;
+text-align: center;
+text-decoration: none;
+color: blue;
+position: absolute;
+right: 10px;
+line-height: 65px;
+}
+
+footer{
+width: 100%;
+height: 10vh;
+background-color: rgba(63, 0, 63, 0.464);
+color: blueviolet;
+}
+
+footer div{
+width: fit-content;
+height: 15px;
+margin-left: auto;
+margin-right: auto;
+}
+
+header{
+margin-bottom: 30px;
+}
+
+.post{
+width: 70%;
+height: 200px;
+background-color: rgba(48, 1, 70, 0.415);
+margin-left: 29px;
+margin-top: 50px;
+margin-bottom: 50px;
+padding: 5px;
+color: yellow;
+
+}
+
+img{
+width:10vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
